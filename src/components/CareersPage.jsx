@@ -270,7 +270,7 @@ export default function CareerSalesman() {
                 Send the scanned copy to
                 <span className="font-semibold text-blue-600">
                   {" "}
-                  career@poketstor.com
+                  contact.nexvellc@gmail.com
                 </span>
               </li>
             </ol>

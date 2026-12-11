@@ -92,7 +92,7 @@ const ContactPage = ({ navigateTo }) => {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-800">Email</h3>
-                    <p className="text-gray-600">support@poketstor.com</p>
+                    <p className="text-gray-600">contact.nexvellc@gmail.com</p>
                   </div>
                 </div>
 {/*                 
